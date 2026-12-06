@@ -1,0 +1,21 @@
+Dear @{items('For_each')?['name']},
+
+This is an official reminder from the Fee Management System regarding your outstanding fee payment.
+
+STUDENT FEE DETAILS
+
+Student ID: @{items('For_each')?['studentId']}
+Total Fee: ₹@{items('For_each')?['totalFee']}
+Amount Paid: ₹@{items('For_each')?['paidAmount']}
+Outstanding Amount: ₹@{items('For_each')?['remainingFee']}
+Due Date: @{items('For_each')?['dueDate']}
+
+You are requested to clear the outstanding amount at the earliest.
+
+If you have already completed the payment, please disregard this email.
+
+For any queries regarding your fee payment, please contact the administration office.
+
+Regards,
+Administration
+Fee Management System

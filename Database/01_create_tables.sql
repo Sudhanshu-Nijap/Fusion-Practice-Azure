@@ -1,0 +1,18 @@
+-- students
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL,
+    Email NVARCHAR(150) NOT NULL UNIQUE,
+    Course NVARCHAR(100) NOT NULL,
+    TotalFee DECIMAL(10, 2) NOT NULL,
+    PaidAmount DECIMAL(10, 2) NOT NULL DEFAULT 0,
+    DueDate DATE NOT NULL,
+    EntraObjectID NVARCHAR(100) NULL
+);
+-- admin
+CREATE TABLE Administrators (
+    AdminID INT PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL,
+    Email NVARCHAR(150) NOT NULL UNIQUE,
+    Role NVARCHAR(50) NOT NULL
+);
